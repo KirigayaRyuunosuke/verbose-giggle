@@ -43,6 +43,7 @@ jobs:
         run: docker push --all-tags "$IMAGE"
 
   build-frontend:
+    needs: test
     runs-on: ubuntu-24.04
     permissions:
       contents: read
